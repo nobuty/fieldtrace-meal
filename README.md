@@ -2,7 +2,7 @@
 
 A monitoring, evaluation, accountability and learning (MEAL) portfolio prototype.
 
-**[Live demo](https://fieldtrace-meal.centeredmug64.chatgpt.site)**
+**[Live demo](https://nobuty.github.io/fieldtrace-meal/)**
 
 ## What it demonstrates
 
